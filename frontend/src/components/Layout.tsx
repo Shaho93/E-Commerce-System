@@ -43,6 +43,11 @@ export function Layout({ children }: { children: ReactNode }) {
       <main className="container main">{children}</main>
       <footer className="footer">
         <div className="container">
+          <p className="footer__cta">
+            <a href="https://kindiit.de/kontakt" target="_blank" rel="noopener" className="btn">
+              Eigenen Onlineshop anfragen
+            </a>
+          </p>
           Kindi Rösterei ist ein fiktiver Demo-Shop von{" "}
           <a href="https://kindiit.de" target="_blank" rel="noopener noreferrer">
             KindiIT
