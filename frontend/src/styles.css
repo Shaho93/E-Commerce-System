@@ -793,3 +793,7 @@ select:focus {
     transition: none !important;
   }
 }
+
+.footer__cta {
+  margin: 0 0 1rem;
+}
